@@ -1,6 +1,8 @@
 # Trực thăng giấy rơi lâu nhất khi nào?
 
-Một thí nghiệm mô phỏng thời gian rơi của trực thăng giấy. Chương trình thay đổi kích thước, tỷ lệ cánh, định lượng giấy, số kẹp và độ cao thả; sau đó so sánh thời gian rơi giữa các cấu hình.
+Một thí nghiệm mô phỏng thời gian rơi của trực thăng giấy, viết lại dựa trên [helicopter3D](https://github.com/ngdvan/helicopter3D). Chương trình thay đổi kích thước, tỷ lệ cánh, định lượng giấy, số kẹp và độ cao thả; sau đó so sánh thời gian rơi giữa các cấu hình.
+
+Phiên bản này chạy mô phỏng đa luồng và ghi kết quả ra JSON, không có giao diện mô phỏng trực quan. Viewer riêng đọc JSON để hiển thị biểu đồ và xuất dữ liệu ra Excel.
 
 ## Thí nghiệm
 
